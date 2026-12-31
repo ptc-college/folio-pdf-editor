@@ -1,8 +1,13 @@
 # Folio
 
-Folio is a PDF editor for Windows on Arm computers, such as the Surface Laptop with a Snapdragon processor.
+Folio is a PDF editor for Windows.
 
-**[Download the latest installer](https://github.com/ptc-college/folio-pdf-editor/releases/latest)**
+**[Download the latest installer](https://github.com/ptc-college/folio-pdf-editor/releases/latest)**, choosing the one for your kind of computer:
+
+- **Folio-…-Arm64-Setup.exe** for Windows on Arm computers, such as a Surface Laptop with a Snapdragon processor.
+- **Folio-…-x64-Setup.exe** for ordinary Windows PCs with an Intel or AMD processor.
+
+Not sure which you have? Open **Settings › System › About** and look at **System type**: "ARM-based processor" means Arm64, and "x64-based processor" means x64. If you pick the wrong one, the installer says so and names the right file.
 
 It installs for your own Windows account, without administrator rights. A newer version updates the older one and keeps your settings.
 
