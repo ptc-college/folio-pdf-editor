@@ -67,3 +67,29 @@ Colour profiles: SWOP 2006 Coated #3, GRACoL 2013 (IDEAlliance), ISO Coated v2 (
 Tesseract OCR (WebAssembly build, with Leptonica, zlib and libpng) and its language data
     licence: Apache-2.0 (Tesseract, tesseract.js-core, tessdata), BSD-2-Clause (Leptonica), zlib, libpng, MIT (data packages)
     file: tesseract.txt
+
+EmbedPDF notices
+    licence: Apache-2.0 (notice file)
+    file: embedpdf-NOTICE.txt
+
+Libraries inside PDFium: FreeType, HarfBuzz, Skia, Anti-Grain Geometry, ICU, OpenJPEG, libjpeg-turbo, libpng,
+Little CMS, zlib, Brotli, Abseil, fast_float, simdutf, Highway, dragonbox
+    licence: FreeType licence, MIT, BSD, Apache-2.0, IJG, libpng, zlib, Unicode and others
+    file: pdfium-libraries.txt
+
+Libraries inside Tesseract: libtiff, libjpeg (Independent JPEG Group), giflib, libwebp, openlibm
+    licence: libtiff, IJG, MIT, BSD-3-Clause and others
+    file: tesseract-libraries.txt
+
+Emscripten, musl and LLVM libc++ (inside the WebAssembly parts)
+    licence: MIT, Apache-2.0 with LLVM exception
+    file: emscripten.txt
+
+fflate (compression)
+    licence: MIT
+    file: fflate.txt
+
+NSIS (makes the installer and uninstaller)
+    licence: zlib/libpng, bzip2, CPL-1.0
+    file: nsis.txt
+

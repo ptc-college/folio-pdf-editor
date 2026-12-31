@@ -1,0 +1,7 @@
+Notices that come with the EmbedPDF runtime 3.10.0.
+
+EmbedPDF engine runtime:
+PDFium is a Google project; EmbedPDF Runtime is an independent fork, not affiliated with or endorsed by Google.
+
+EmbedPDF engine runtime, wasm32 binary:
+Derived from PDFium; not affiliated with or endorsed by Google.

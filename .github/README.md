@@ -31,4 +31,21 @@ The [technical notes](../README.md) explain how Folio is put together and how to
 
 Folio's own code is under the [MIT licence](../LICENSE): you may use, change and share it, as long as you keep the copyright notice.
 
-Parts made by other people keep their own licences, which are in [licenses/web](../licenses/web). In particular, the colour profiles may be shared but not altered or sold, as [their terms](../licenses/web/icc-profiles.txt) explain.
+Parts made by other people, listed below, keep their own licences.
+
+## Credits
+
+Folio is built on other people's work, with thanks to:
+
+- **[PDFium](https://pdfium.googlesource.com/pdfium/)**, Google's PDF engine, which reads, draws and edits the pages. Folio uses it through the **[EmbedPDF](https://www.embedpdf.com)** runtime by CloudPDF. PDFium itself includes [FreeType](https://freetype.org), Skia, HarfBuzz, OpenJPEG, libjpeg-turbo and others.
+- **[qpdf](https://github.com/qpdf/qpdf)**, for password protection
+- **[Tesseract](https://github.com/tesseract-ocr/tesseract)**, through [tesseract.js](https://github.com/naptha/tesseract.js), for recognising text in scanned pages
+- **[Little CMS](https://www.littlecms.com)**, for converting colours for print, with colour profiles from IDEAlliance, X-Rite, Heidelberg and the European Color Initiative
+- **[Wails](https://wails.io)** and **[React](https://react.dev)**, for the app's window and controls, and Microsoft's **[Fluent UI icons](https://github.com/microsoft/fluentui-system-icons)**
+- The **DejaVu**, **Caveat**, **Dancing Script**, **Great Vibes** and **Homemade Apple** fonts
+
+Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved. This software is based in part on the work of the Independent JPEG Group.
+
+The [full list](../licenses/web/THIRD-PARTY-NOTICES.txt) and every licence are in [licenses/web](../licenses/web). The Go libraries in the Windows part are named in [host/go.mod](../host/go.mod), and the installer puts their licences in Folio's `licenses` folder with the rest. The colour profiles may be shared but not altered or sold, as [their terms](../licenses/web/icc-profiles.txt) explain.
+
+Folio is an independent project. It is not affiliated with or endorsed by Google or any of the projects above.
