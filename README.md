@@ -1,7 +1,24 @@
-# Folio 1.7.7 source
+# Folio 1.7.8 source
 
 Folio is a PDF editor for Windows (Windows on Arm and ordinary x64 PCs). This folder builds the complete app:
-`./build.sh` makes `build/arm64/Folio.exe` and `build/Folio-1.7.7-Arm64-Setup.exe` and `build/Folio-1.7.7-x64-Setup.exe`.
+`./build.sh` makes `build/arm64/Folio.exe` and `build/Folio-1.7.8-Arm64-Setup.exe` and `build/Folio-1.7.8-x64-Setup.exe`.
+
+## 1.7.8
+
+- **Save as a Word document** (`web/fix/pdf2word.js`, ⋯ menu › Save as a Word document…). Uses the
+  engine's paragraph finder (`textBlocks`, the same one text editing uses: runs with font, size,
+  bold, italic, colour; paragraph alignment) and rebuilds flowing Word text:
+  running headers, footers and page numbers (repeating text in the top/bottom bands) are left out;
+  notes at the foot of a page (smaller text, or text starting with a small raised number, below the
+  body) become real Word footnotes, joined across pages, and each raised number in the text links to
+  the note with that number on the same page (so a whole RTR issue, where each article numbers its
+  notes from 1, links correctly; a note whose number isn't found is linked from the end of its page's
+  last paragraph, so no note text is lost); paragraphs broken by a page end or a word set apart (Hebrew)
+  are joined; headings come from the bookmarks (level 1-3), else from larger type; pictures are
+  rendered from the page at their place; page size and margins follow the first page. Reading order
+  is the file's own unless it jumps back up the page (forms), then top to bottom.
+  Tables, columns and text boxes come out as paragraphs; scans need Recognise text first.
+- Test: `tests/word178.mjs` (footnotes all linked, the .docx parts are well-formed XML).
 
 ## 1.7.7
 

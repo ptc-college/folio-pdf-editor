@@ -676,3 +676,4 @@ async function exportComments(doc) {
 
 window.__folioExportComments = exportComments;
 window.__folioCommentsTest = { readAnnots, commentList, toText, toDocx, toDocxXml, markedText, around, pdfDate, pageLabels, text };
+window.__folioZip = zip;

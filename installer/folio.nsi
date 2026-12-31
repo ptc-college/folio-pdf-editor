@@ -5,7 +5,7 @@
 ; updates any earlier version in place, keeping settings, saved signatures
 ; and Digital IDs (all in %APPDATA%\Folio, which it never touches).
 ;
-;   makensis -DVERSION=1.7.7 -DSRC=../build [-DARCH=x64] folio.nsi
+;   makensis -DVERSION=1.7.8 -DSRC=../build [-DARCH=x64] folio.nsi
 
 Unicode true
 ManifestDPIAware true
