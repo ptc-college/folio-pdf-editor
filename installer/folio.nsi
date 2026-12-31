@@ -1,10 +1,11 @@
-; Folio per-user installer for Windows on Arm (Arm64). No administrator
+; Folio per-user installer, for Windows on Arm (-DARCH=arm64, the default) or for ordinary
+; Intel/AMD Windows PCs (-DARCH=x64). No administrator
 ; rights are needed: everything goes under the current user's profile and
 ; HKEY_CURRENT_USER. It installs Folio on a computer that never had it, and
 ; updates any earlier version in place, keeping settings, saved signatures
 ; and Digital IDs (all in %APPDATA%\Folio, which it never touches).
 ;
-;   makensis -DVERSION=1.7.6 -DSRC=../build folio.nsi
+;   makensis -DVERSION=1.7.6 -DSRC=../build [-DARCH=x64] folio.nsi
 
 Unicode true
 ManifestDPIAware true
@@ -19,6 +20,15 @@ SetCompressor /SOLID lzma
   !define SRC "..\build"
 !endif
 
+!ifndef ARCH
+  !define ARCH "arm64"
+!endif
+!if "${ARCH}" == "x64"
+  !define ARCHNAME "x64"
+!else
+  !define ARCHNAME "Arm64"
+!endif
+
 !define APP       "Folio"
 !define EXE       "Folio.exe"
 !define UNEXE     "Uninstall Folio.exe"
@@ -29,7 +39,7 @@ SetCompressor /SOLID lzma
 !define MUTEX     "wails-app-com.folio.pdf-editor.c6d1sim"
 
 Name "${APP}"
-OutFile "${SRC}\Folio-${VERSION}-Setup.exe"
+OutFile "${SRC}\Folio-${VERSION}-${ARCHNAME}-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\Folio"
 InstallDirRegKey HKCU "${UNKEY}" "InstallLocation"
 BrandingText "Folio ${VERSION}"
@@ -89,7 +99,7 @@ Section "Folio" SecMain
   ; scanner or OneDrive can hold the file for a moment
   ${Do}
     ClearErrors
-    File "/oname=${EXE}" "${SRC}\arm64\${EXE}"
+    File "/oname=${EXE}" "${SRC}\${ARCH}\${EXE}"
     ${IfNot} ${Errors}
       ${Break}
     ${EndIf}
@@ -180,10 +190,20 @@ Function .onInit
   SetShellVarContext current
   SectionSetSize ${SecMain} 47000
 !ifndef NOARCHCHECK
-  ${IfNot} ${IsNativeARM64}
-    MessageBox MB_ICONSTOP "This version of Folio is for Windows on Arm (Arm64) computers."
+!if "${ARCH}" == "x64"
+  ${If} ${IsNativeARM64}
+    MessageBox MB_ICONSTOP "This is the version of Folio for ordinary (Intel or AMD) Windows PCs. This computer is a Windows on Arm computer: use Folio-${VERSION}-Arm64-Setup.exe instead."
+    Abort
+  ${ElseIfNot} ${IsNativeAMD64}
+    MessageBox MB_ICONSTOP "This version of Folio needs 64-bit Windows."
     Abort
   ${EndIf}
+!else
+  ${IfNot} ${IsNativeARM64}
+    MessageBox MB_ICONSTOP "This is the version of Folio for Windows on Arm computers. For an ordinary (Intel or AMD) Windows PC, use Folio-${VERSION}-x64-Setup.exe instead."
+    Abort
+  ${EndIf}
+!endif
 !endif
   ; files can't be replaced while Folio is open
   ${Do}

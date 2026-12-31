@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds Folio for Windows on Arm (Arm64) from this folder on Linux:
+# Builds Folio for Windows on Arm (Arm64) and for ordinary x64 Windows PCs, from this folder on Linux:
 # web code, Windows resources, Folio.exe, licence folder and the installer.
 # Needs: Go (go1.27.5 or later; GOTOOLCHAIN=go1.27.5 fetches it), python3,
 # makensis (apt install nsis), and npx esbuild for the syntax check.
@@ -39,10 +39,16 @@ rm -rf "$OUT"; mkdir -p "$OUT/arm64"
 (cd host && GOOS=windows GOARCH=arm64 go vet -tags desktop,production . && \
   GOOS=windows GOARCH=arm64 go build -trimpath -tags desktop,production \
     -ldflags "-s -w -H windowsgui -X main.Version=$VERSION" -o "$OUT/arm64/Folio.exe" .)
+echo "== Folio.exe for ordinary (Intel/AMD, x64) Windows PCs"
+mkdir -p "$OUT/x64"
+(cd host && GOOS=windows GOARCH=amd64 go vet -tags desktop,production . && \
+  GOOS=windows GOARCH=amd64 go build -trimpath -tags desktop,production \
+    -ldflags "-s -w -H windowsgui -X main.Version=$VERSION" -o "$OUT/x64/Folio.exe" .)
 
 echo "== licences"
 python3 tools/licenses.py "$OUT/arm64/Folio.exe" "$OUT/licenses"
 
 echo "== installer"
-(cd installer && makensis -V2 -DVERSION="$VERSION" -DSRC="$OUT" folio.nsi)
-ls -la "$OUT"/*.exe "$OUT"/arm64/Folio.exe
+(cd installer && makensis -V2 -DVERSION="$VERSION" -DSRC="$OUT" -DARCH=arm64 folio.nsi)
+(cd installer && makensis -V2 -DVERSION="$VERSION" -DSRC="$OUT" -DARCH=x64 folio.nsi)
+ls -la "$OUT"/*.exe "$OUT"/arm64/Folio.exe "$OUT"/x64/Folio.exe

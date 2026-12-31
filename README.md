@@ -1,9 +1,12 @@
 # Folio 1.7.6 source
 
-Folio is a PDF editor for Windows on Arm. This folder builds the complete app:
-`./build.sh` makes `build/arm64/Folio.exe` and `build/Folio-1.7.6-Setup.exe`.
+Folio is a PDF editor for Windows (Windows on Arm and ordinary x64 PCs). This folder builds the complete app:
+`./build.sh` makes `build/arm64/Folio.exe` and `build/Folio-1.7.6-Arm64-Setup.exe` and `build/Folio-1.7.6-x64-Setup.exe`.
 
 ## 1.7.6
+- Also built for ordinary (Intel/AMD, x64) Windows PCs: build.sh makes build/x64/Folio.exe and
+  folio.nsi takes -DARCH=x64; installers are Folio-VER-Arm64-Setup.exe and Folio-VER-x64-Setup.exe, and
+  each refuses the other kind of computer with a message naming the right file.
 - Touchpad pinch zoom works again: host/main.go had DisablePinchZoom: true (the 1.0.0 value) since the
   1.7.0 rebuild; 1.2.0-1.6.9 had it false, so WebView2 passes the pinch to the page as Ctrl+wheel.
 - The ... menu is grouped (patch176.py, fix/menu.js draws fold-outs): Open recent, Pages (Extract,
