@@ -6,11 +6,11 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 ROOT=$PWD
-VERSION=${VERSION:-1.7.6}
+VERSION=${VERSION:-1.7.7}
 OUT=$ROOT/build
 export GOTOOLCHAIN=${GOTOOLCHAIN:-go1.27.5} CGO_ENABLED=0
 
-echo "== web code (1.6.9 bundle + web/patch170.py, patch172.py, patch173.py, patch174.py, patch175.py, patch176.py)"
+echo "== web code (1.6.9 bundle + web/patch170.py, patch172.py, patch173.py, patch174.py, patch175.py, patch176.py, patch177.py)"
 rm -rf host/dist
 cp -r web/base-dist host/dist
 W=$(mktemp -d)
@@ -24,7 +24,10 @@ python3 web/patch174.py "$W/1.7.3.js" "$W/booklet.min.js" "$W/1.7.4.js"
 npx --yes esbuild web/fix/otfcid.js --bundle --format=iife --minify --target=chrome110 --log-level=warning --outfile="$W/otfcid.min.js"
 python3 web/patch175.py "$W/1.7.4.js" "$W/otfcid.min.js" "$W/1.7.5.js"
 npx --yes esbuild web/fix/menu.js --bundle --format=iife --minify --target=chrome110 --log-level=warning --outfile="$W/menu.min.js"
-python3 web/patch176.py "$W/1.7.5.js" "$W/menu.min.js" host/dist/assets/index-CY209ggu.js
+python3 web/patch176.py "$W/1.7.5.js" "$W/menu.min.js" "$W/1.7.6.js"
+npx --yes esbuild web/fix/unhybrid.js --bundle --format=iife --minify --target=chrome110 --log-level=warning --outfile="$W/unhybrid.min.js"
+for f in spread labels; do npx --yes esbuild web/fix/$f.js --bundle --format=iife --minify --target=chrome110 --log-level=warning --outfile="$W/$f.min.js"; done
+python3 web/patch177.py "$W/1.7.6.js" host/dist/assets/index-CY209ggu.js "$W/unhybrid.min.js" "$W/spread.min.js" "$W/labels.min.js"
 npx --yes esbuild host/dist/assets/index-CY209ggu.js --format=esm --log-level=error --outfile=/tmp/folio-syntax-check.js
 sha256sum -c web/engine.sha256
 
