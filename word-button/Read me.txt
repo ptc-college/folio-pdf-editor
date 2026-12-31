@@ -1,0 +1,27 @@
+Folio button for Word
+=====================
+
+This adds a "Create PDF with Folio" button to the end of Word's Home tab. The button saves your
+document (asking where, if it has never been saved) and opens it in Folio's "Create PDF from Word"
+window, the same as choosing Create PDF from Word in Folio: bookmarks from the headings, fonts
+embedded, and your PDF settings (including PDF/X-1a for the printer).
+
+To add it
+1. Close Word.
+2. Double-click "Add Folio button to Word.cmd". A black window shows what it is doing and says
+   "Done" at the end (it takes about 10 seconds). Press a key to close it.
+3. Open Word. The Home tab ends with a Folio group. Keyboard: Alt, H, F, P.
+
+To take it away: close Word and double-click "Remove Folio button from Word.cmd".
+
+What it changes
+- It puts one file, Folio.dotm, in Word's Startup folder
+  (usually C:\Users\<you>\AppData\Roaming\Microsoft\Word\STARTUP). Word loads it every time it
+  starts. It holds only the button and its short macro (FolioWord.bas, readable in this folder).
+- To let Word put the macro into that file, the Word setting "Trust access to the VBA project
+  object model" is switched on for a few seconds while the file is made, then put back as it was.
+
+Needs Folio 1.5.4 or later, installed in the usual place (C:\Users\<you>\AppData\Local\Programs\Folio).
+
+Updated 29 December 2026 (with Folio 1.7.5): documents whose names contain Greek, Hebrew or other
+non-English letters now open in Folio too. If you added the button before, run "Add Folio button to Word" again.

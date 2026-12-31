@@ -1,0 +1,280 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 9 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 11 0 R
+/PageLabels <<
+/Nums [ 0 <<
+/S /D
+/St 233
+>> ]
+>>
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 432 648 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 192
+>>
+stream
+Gat%Y0b/e#'L[:C0r8%rMr4V0['K:1!9)rjY^B[k;,8i2$O[n0a^jt"Gm_q520Wqh*FX@m:beo%9#:^Q`1DRKa$7-2>bht[D$7.HOCh`&PLhcU)-`>G7lAr%LYUOuZUU-A+"61_/jU4conR)LQCKq$[Qn>+L6V1kZZ@n(d<LWZf(;/,)4DRq>7eFIe]pDV~>
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 432 648 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R ]
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 184
+>>
+stream
+Gat%Y0b2&S&-VmC@S<@"ECf:ZJr50>5%*@p2G,TbI?Jk>;4sST5q?e,`Jd)?cRdt5^lbia)jhOcLM=m8FMWfkL"AQ"q'ar(mCiX]=C#dicog:,I?9+%e3eXT81_p3EOc9:5at!n]=7Y[PBr6+K$4[B'uK;MXFQo]/b0Srjsil4pYA.*!np71&H~>
+endstream
+endobj
+11 0 obj
+<<
+>>
+endobj
+12 0 obj
+<<
+/Subtype /Highlight
+/Rect [ 101.324 560 131.984 570.8 ]
+/QuadPoints [ 101.324 570.8 131.984 570.8 101.324 558 131.984 558 ]
+/Contents (Is this the right colour\077)
+/T (Alice Editor)
+/M (D\07220261229101500\05311\04700\047)
+/Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/Subtype /StrikeOut
+/Rect [ 210.644 560 225.308 570.8 ]
+/QuadPoints [ 210.644 570.8 225.308 570.8 210.644 558 225.308 558 ]
+/T (Alice Editor)
+/M (D\07220261229101600\05311\04700\047)
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Subtype /Caret
+/Rect [ 222.308 556 228.308 564 ]
+/Contents (the)
+/T (Alice Editor)
+/IRT 13 0 R
+/RT /Group
+/M (D\07220261229101600\05311\04700\047)
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/Subtype /StrikeOut
+/Rect [ 201.644 530 238.976 540.8 ]
+/QuadPoints [ 201.644 540.8 238.976 540.8 201.644 528 238.976 528 ]
+/T (Bob Author)
+/M (D\07220261229111600\05311\04700\047)
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Subtype /Text
+/Rect [ 400 560 420 580 ]
+/Contents (\376\377\000C\000h\000e\000c\000k\000 \003\273\003\314\003\263\003\277\003\302\000 \000a\000n\000d\000 \005\321\005\260\005\274\005\350\005\265\005\320\005\351\005\264\005\301\005\331\005\352\000 \000h\000e\000r\000e)
+/T (Bob Author)
+/M (D\07220261229120000\05311\04700\047)
+/Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Subtype /Text
+/Rect [ 400 560 420 580 ]
+/Contents (Done\054 thanks)
+/T (Alice Editor)
+/IRT 16 0 R
+/M (D\07220261229130000\05311\04700\047)
+/Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/Subtype /Text
+/Rect [ 400 560 420 580 ]
+/Contents (Accepted set by Alice Editor)
+/T (Alice Editor)
+/IRT 16 0 R
+/State (Accepted)
+/StateModel (Review)
+/M (D\07220261229130100\05311\04700\047)
+/Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/Subtype /Popup
+/Rect [ 400 400 500 500 ]
+/Parent 16 0 R
+/Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/Subtype /Link
+/Rect [ 50 50 100 60 ]
+/Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/Subtype /Caret
+/Rect [ 203.464 526 209.464 534 ]
+/Contents (new)
+/T (Alice Editor)
+/M (D\07220261229140000\05311\04700\047)
+/Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/Subtype /FreeText
+/Rect [ 50 300 250 330 ]
+/Contents (Move this paragraph up)
+/T (Bob Author)
+/M (D\07220261229150000\05311\04700\047)
+/Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/Subtype /Square
+/Rect [ 50 200 150 250 ]
+/T (Bob Author)
+/Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/Subtype /Stamp
+/Rect [ 300 100 400 150 ]
+/Name /FolioSignature
+/T (J)
+/Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/Subtype /Stamp
+/Rect [ 300 200 400 250 ]
+/Name /SBApproved
+/T (Alice Editor)
+/Type /Annot
+>>
+endobj
+xref
+0 26
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000119 00000 n 
+0000000235 00000 n 
+0000000499 00000 n 
+0000000782 00000 n 
+0000000823 00000 n 
+0000000930 00000 n 
+0000001039 00000 n 
+0000001276 00000 n 
+0000001552 00000 n 
+0000001574 00000 n 
+0000001833 00000 n 
+0000002051 00000 n 
+0000002234 00000 n 
+0000002450 00000 n 
+0000002812 00000 n 
+0000002987 00000 n 
+0000003214 00000 n 
+0000003306 00000 n 
+0000003379 00000 n 
+0000003539 00000 n 
+0000003710 00000 n 
+0000003803 00000 n 
+0000003909 00000 n 
+trailer
+<<
+/Size 26
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+4022
+%%EOF

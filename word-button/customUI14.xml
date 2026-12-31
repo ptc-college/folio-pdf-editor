@@ -1,0 +1,14 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabHome">
+        <group id="FolioGroup" label="Folio">
+          <button id="FolioCreatePdfButton" label="Create PDF with Folio" size="large" imageMso="FileSaveAsPdfOrXps"
+                  screentip="Create PDF with Folio"
+                  supertip="Saves this document and opens it in Folio's Create PDF from Word: bookmarks from the headings, fonts embedded, and your PDF settings (including PDF/X-1a for the printer)."
+                  keytip="FP" onAction="FolioCreatePdf"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

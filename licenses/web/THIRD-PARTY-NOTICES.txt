@@ -1,0 +1,69 @@
+Folio includes the following third-party software. Each licence text is in this folder.
+
+EmbedPDF engine runtime (PDFium WebAssembly build)
+    licence: Apache-2.0
+    file: embedpdf_engine-runtime.txt
+
+EmbedPDF engine runtime, wasm32 binary
+    licence: Apache-2.0
+    file: embedpdf_engine-runtime-wasm32.txt
+
+React
+    licence: MIT
+    file: react.txt
+
+React DOM
+    licence: MIT
+    file: react-dom.txt
+
+scheduler
+    licence: MIT
+    file: scheduler.txt
+
+Fluent UI System Icons
+    licence: MIT
+    file: fluentui_svg-icons.txt
+
+Caveat font
+    licence: OFL-1.1
+    file: fontsource_caveat.txt
+
+Dancing Script font
+    licence: OFL-1.1
+    file: fontsource_dancing-script.txt
+
+Great Vibes font
+    licence: OFL-1.1
+    file: fontsource_great-vibes.txt
+
+Homemade Apple font
+    licence: Apache-2.0
+    file: fontsource_homemade-apple.txt
+
+PDFium
+    licence: BSD-3-Clause
+    file: pdfium.txt
+
+DejaVu fonts
+    licence: Bitstream Vera / public domain
+    file: dejavu-fonts.txt
+
+qpdf (WebAssembly build, with zlib and libjpeg-turbo)
+    licence: Apache-2.0 (qpdf), zlib, IJG/BSD-3-Clause, ISC
+    file: qpdf.txt
+
+Little CMS (lcms-wasm WebAssembly build), colour management
+    licence: MIT
+    file: lcms-wasm.txt
+
+jpeg-js (JPEG decoder, vendored)
+    licence: BSD-3-Clause / Apache-2.0 (Mozilla pdf.js)
+    file: jpeg-js.txt
+
+Colour profiles: SWOP 2006 Coated #3, GRACoL 2013 (IDEAlliance), ISO Coated v2 (Heidelberg/ECI)
+    licence: IDEAlliance; Heidelberg profile licence
+    file: icc-profiles.txt
+
+Tesseract OCR (WebAssembly build, with Leptonica, zlib and libpng) and its language data
+    licence: Apache-2.0 (Tesseract, tesseract.js-core, tessdata), BSD-2-Clause (Leptonica), zlib, libpng, MIT (data packages)
+    file: tesseract.txt

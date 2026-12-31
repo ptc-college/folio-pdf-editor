@@ -1,0 +1,14 @@
+# Made by build.sh
+/build/
+/host/dist/
+*.syso
+*.exe
+
+# Never publish keys, certificates or Digital IDs
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+
+node_modules/

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <path d="M62 16h96l50 50v162a14 14 0 0 1-14 14H62a14 14 0 0 1-14-14V30a14 14 0 0 1 14-14z" fill="#fbfaf7" stroke="#59606a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M158 16v36a14 14 0 0 0 14 14h36" fill="#dde1e6" stroke="#59606a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M84 70h52M84 98h88M84 126h88" stroke="#9aa0a8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="30" y="154" width="138" height="66" rx="10" fill="#b3372c"/>
+  <text x="99" y="200" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="44" fill="#fff" letter-spacing="2">PDF</text>
+</svg>
